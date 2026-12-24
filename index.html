@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NovaSkill: стоит ли переходить от аутсорсингового отдела продаж к собственной команде. Данные за июнь–август 2026.">
+  <title>NovaSkill · Свой отдел продаж или аутсорсинг</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand">
+        <strong>NovaSkill</strong>
+        <span>Отдел продаж · июнь–август 2026</span>
+      </div>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#decision">Решение</a>
+        <a href="#flow">Поток</a>
+        <a href="#team">Команда</a>
+        <a href="#funnel">Воронка</a>
+        <a href="#staff">Штат</a>
+        <a href="#plan">План</a>
+      </nav>
+      <div class="seg" id="periodSwitch" role="group" aria-label="Период">
+        <button type="button" data-period="jun">Июнь</button>
+        <button type="button" data-period="jul">Июль</button>
+        <button type="button" data-period="aug">Август</button>
+      </div>
+    </div>
+  </header>
+
+  <noscript><p class="wrap note">Для интерактивных элементов и графиков включите JavaScript.</p></noscript>
+
+  <main class="wrap">
+
+    <!-- 1. Решение -->
+    <section id="decision" class="block">
+      <div class="card verdict">
+        <div class="verdict-main">
+          <span class="pill pill-own">Управленческий вывод</span>
+          <h1>Переходить на свой отдел продаж — да, но поэтапно</h1>
+          <p class="lead">Подрядчик не успевает отвечать, а основной поток приходит вечером. Своя команда даст контроль над графиком и приоритетами. Подрядчика стоит оставить на дни запусков.</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="showRec">Показать рекомендацию</button>
+            <a class="btn" href="#staff">Проверить расчёт штата</a>
+          </div>
+        </div>
+        <div class="staff-summary" aria-label="Необходимый штат">
+          <div><b>7</b><span>менеджеров<br>в смене</span></div>
+          <div><b>10</b><span>базовый штат<br>5/2</span></div>
+          <div class="accent"><b>12</b><span>штат с резервом<br>20 %</span></div>
+        </div>
+      </div>
+
+      <div class="grid g4">
+        <article class="card kpi">
+          <h3>Первое касание, медиана</h3>
+          <p class="value">8 ч 40 мин</p>
+          <p class="ctx bad">▲ в 35 раз дольше ориентира 15 мин</p>
+        </article>
+        <article class="card kpi">
+          <h3>Ответ за 15 минут</h3>
+          <p class="value">6 %</p>
+          <p class="ctx bad">94 из 100 ждут дольше</p>
+        </article>
+        <article class="card kpi">
+          <h3>Поток с 18:30 до 22:30</h3>
+          <p class="value">64 %</p>
+          <p class="ctx">за 4 часа из 24</p>
+        </article>
+        <article class="card kpi">
+          <h3>Тёплые контакты, авг. к июню</h3>
+          <p class="value">+91 %</p>
+          <p class="ctx">с 92 до 176 в день</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Поток -->
+    <section id="flow" class="block">
+      <div class="head">
+        <h2>Поток вырос почти вдвое за два месяца</h2>
+        <p>Средние значения за день. Переключатель периода — в верхней панели.</p>
+      </div>
+
+      <div class="grid g4" id="periodKpis" aria-live="polite"></div>
+
+      <div class="grid g3">
+        <article class="card">
+          <h3><i class="dot warm"></i>Новые тёплые контакты в день</h3>
+          <div class="bars" id="warmChart"></div>
+        </article>
+        <article class="card">
+          <h3><i class="dot hot"></i>Горячие заявки в день</h3>
+          <div class="bars" id="hotChart"></div>
+        </article>
+        <article class="card">
+          <h3>Когда приходят контакты</h3>
+          <div class="split" role="img" aria-label="64 процента контактов приходят с 18:30 до 22:30, 36 процентов — в остальные 20 часов">
+            <span class="s-peak" style="width:64%">64 %</span>
+            <span class="s-rest" style="width:36%">36 %</span>
+          </div>
+          <ul class="legend">
+            <li><i class="dot warm"></i>18:30–22:30 (4 часа)</li>
+            <li><i class="dot mute"></i>остальные 20 часов</li>
+          </ul>
+          <p class="insight">В час вечернего окна приходит примерно <b>в 9 раз больше</b> контактов, чем в среднем за час остального времени.</p>
+        </article>
+      </div>
+
+      <div class="card launch">
+        <h3>Живой запуск — отдельный режим (обычно 2 дня)</h3>
+        <div class="grid g3 flat">
+          <div><p class="value">420</p><p class="ctx">контактов в день в среднем · ×2,4 к августу</p></div>
+          <div><p class="value">690</p><p class="ctx">максимальный пик контактов · ×3,9 к августу</p></div>
+          <div><p class="value">86</p><p class="ctx">горячих заявок в пиковый день · ×4,8 к августу</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Команда -->
+    <section id="team" class="block">
+      <div class="head">
+        <h2>Людей достаточно, скорости — нет</h2>
+        <p>Текущая аутсорсинговая команда. Данные даны за весь период, без разбивки по месяцам.</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>Через сколько получают первый ответ</h3>
+          <div class="split tall" role="img" aria-label="6 процентов за 15 минут, 28 процентов от 15 минут до 3 рабочих часов, 66 процентов дольше">
+            <span class="s-fast" style="width:6%"></span>
+            <span class="s-mid" style="width:28%">28 %</span>
+            <span class="s-slow" style="width:66%">66 %</span>
+          </div>
+          <ul class="legend">
+            <li><i class="dot good"></i>до 15 мин — <b>6 %</b></li>
+            <li><i class="dot mid"></i>15 мин – 3 раб. часа — <b>28 %</b></li>
+            <li><i class="dot bad"></i>дольше — <b>66 %</b></li>
+          </ul>
+          <p class="hint">За 3 рабочих часа нарастающим итогом отвечают 34 %.</p>
+          <div class="meter">
+            <div class="meter-label"><span>Первым отвечает только автоматика</span><b>65 %</b></div>
+            <div class="track"><span class="fill bad-fill" style="width:65%"></span></div>
+            <p class="hint">Человек подключается позже или не подключается.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Загрузка команды подрядчика</h3>
+          <dl class="stats">
+            <div><dt>Менеджеров в штате</dt><dd>12</dd></div>
+            <div><dt>В среднем в смене</dt><dd>9,2</dd></div>
+            <div><dt>Попыток звонка на человека в день</dt><dd>96</dd></div>
+            <div><dt>Сообщений на человека в день</dt><dd>118</dd></div>
+          </dl>
+          <div class="meter">
+            <div class="meter-label"><span>Зафиксированная активность</span><b>6,2 из 7 ч</b></div>
+            <div class="track"><span class="fill" style="width:88.6%"></span></div>
+          </div>
+          <div class="meter">
+            <div class="meter-label"><span>Из них телефон, включая гудки</span><b>2,1 ч (128 мин)</b></div>
+            <div class="track"><span class="fill" style="width:30.5%"></span></div>
+          </div>
+          <p class="insight">9,2 × 6,2 ч ≈ <b>57 часов активности</b> в день против потребности 48 полезных часов. Активность не равна полезной работе, но простое добавление людей вряд ли решит задержки: нужно менять график и очередь заявок.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Воронка -->
+    <section id="funnel" class="block">
+      <div class="head head-row">
+        <div>
+          <h2>Горячая заявка платит в 6 раз чаще</h2>
+          <p>Конверсия из 100 обращений. Полная оплата — в течение 14 дней.</p>
+        </div>
+        <div class="seg" id="funnelSwitch" role="group" aria-label="Тип воронки">
+          <button type="button" data-funnel="warm">Тёплые контакты</button>
+          <button type="button" data-funnel="hot">Горячие заявки</button>
+        </div>
+      </div>
+      <div class="grid g-funnel">
+        <article class="card">
+          <h3 id="funnelTitle"></h3>
+          <div id="funnelChart" class="funnel" aria-live="polite"></div>
+        </article>
+        <article class="card">
+          <h3>Полная оплата из 100</h3>
+          <div class="compare" id="compare"></div>
+          <p class="insight" id="funnelInsight" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Штат -->
+    <section id="staff" class="block">
+      <div class="head">
+        <h2>Расчёт штата и сценарии смены</h2>
+        <p>Допущения: 48 полезных часов в день при текущем (августовском) потоке, 7 полезных часов на менеджера за смену, отдел работает без выходных.</p>
+      </div>
+
+      <ol class="ladder">
+        <li class="card"><span>Расчётная потребность</span><b>7 в смене</b><small>48 ч ÷ 7 ч = 6,86 → вверх</small></li>
+        <li class="card"><span>Базовый штат 5/2</span><b>10 человек</b><small>7 × 7 дней ÷ 5 смен = 9,8 → вверх</small></li>
+        <li class="card accent"><span>С резервом 20 %</span><b>12 человек</b><small>10 × 1,2 — отпуска, болезни, колебания</small></li>
+      </ol>
+      <p class="hint">Если использовать график из допущений задания (6 смен в неделю): 7 × 7 ÷ 6 = 8,2 → 9 человек. Для плана взят 5/2. Резерв 20 % — наше допущение, он не покрывает дни запусков.</p>
+
+      <div class="card sim">
+        <div class="sim-controls">
+          <h3>Симулятор смены</h3>
+          <p class="label">Поток</p>
+          <div class="seg wide" id="loadSwitch" role="group" aria-label="Сценарий потока">
+            <button type="button" data-load="day">Обычный день</button>
+            <button type="button" data-load="launch">Запуск 420</button>
+            <button type="button" data-load="peak">Пик 690</button>
+          </div>
+          <label class="label" for="managers">Менеджеров в смене: <output id="managersOut">7</output></label>
+          <div class="stepper">
+            <button type="button" class="btn step" id="minus" aria-label="Убрать менеджера">−</button>
+            <input type="range" id="managers" min="3" max="30" step="1" value="7">
+            <button type="button" class="btn step" id="plus" aria-label="Добавить менеджера">+</button>
+          </div>
+          <label class="label" for="reserve">Резерв штата: <output id="reserveOut">20 %</output></label>
+          <input type="range" id="reserve" min="10" max="30" step="5" value="20">
+          <p class="hint" id="loadNote"></p>
+        </div>
+
+        <div class="sim-result" aria-live="polite">
+          <div class="sim-top">
+            <div>
+              <p class="label">Нагрузка на одного менеджера</p>
+              <p class="value big" id="perPerson"></p>
+            </div>
+            <span class="status" id="status"></span>
+          </div>
+          <div class="bullet" role="img" id="bullet">
+            <span class="zone z-res"></span><span class="zone z-bal"></span><span class="zone z-def"></span>
+            <span class="bullet-bar" id="bulletBar"></span>
+            <span class="bullet-target"></span>
+          </div>
+          <div class="bullet-scale"><span style="left:0">0 %</span><span style="left:56.67%">85</span><span style="left:66.67%">100 %</span><span style="left:100%">150 %+</span></div>
+          <p class="explain" id="explain"></p>
+          <dl class="stats three">
+            <div><dt>Нужно в смене</dt><dd id="need"></dd></div>
+            <div><dt>Штат 5/2 под сценарий</dt><dd id="base"></dd></div>
+            <div><dt>С резервом</dt><dd id="withReserve"></dd></div>
+          </dl>
+          <p class="insight" id="evening"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. План -->
+    <section id="plan" class="block">
+      <div class="head">
+        <h2>Как переходить: 12 недель с контрольными точками</h2>
+        <p>Предлагаемый план. Следующий этап начинается только после выполнения критериев предыдущего.</p>
+      </div>
+      <ol class="grid g3 phases">
+        <li class="card">
+          <span class="pill">Недели 1–4</span>
+          <h3>Пилот на горячих заявках</h3>
+          <p>4–5 менеджеров в вечернем окне. Очередь: горячие заявки первыми. Подрядчик ведёт остальной поток и служит базой для сравнения.</p>
+        </li>
+        <li class="card">
+          <span class="pill">Недели 5–8</span>
+          <h3>Расширение до 10 человек</h3>
+          <p>График 5/2 со сменами, перекрывающими 18:30–22:30. Команда забирает вечерние тёплые контакты.</p>
+        </li>
+        <li class="card">
+          <span class="pill">Недели 9–12</span>
+          <h3>12 человек и гибрид</h3>
+          <p>Весь обычный поток — у своей команды. Подрядчик подключается на дни запусков по отдельной договорённости.</p>
+        </li>
+      </ol>
+      <div class="grid g2">
+        <article class="card">
+          <h3>Критерии успеха (предлагаемые цели)</h3>
+          <table>
+            <thead><tr><th>Метрика</th><th>Сейчас</th><th>Цель</th></tr></thead>
+            <tbody>
+              <tr><td>Медиана первого касания</td><td>8 ч 40 мин</td><td><b>≤ 15 мин</b></td></tr>
+              <tr><td>Ответ за 15 минут</td><td>6 %</td><td><b>≥ 80 %</b></td></tr>
+              <tr><td>Только автоответ сначала</td><td>65 %</td><td><b>≤ 20 %</b></td></tr>
+              <tr><td>Полная оплата горячих, из 100</td><td>43</td><td><b>≥ 43</b></td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="card">
+          <h3>Что проверить до полного перехода</h3>
+          <ul class="checks">
+            <li><b>Экономика.</b> Стоимости подрядчика, найма и зарплат в данных нет — выгода в деньгах не доказана.</li>
+            <li><b>Эффект своей команды.</b> Рост конверсии не гарантирован; его должен показать пилот.</li>
+            <li><b>Альтернатива.</b> Подрядчику можно поставить тот же SLA и вечерний график и сравнить результат.</li>
+            <li><b>Запуски.</b> 420–690 контактов требуют гибкого ресурса, а не постоянного штата.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">Данные вымышленные, из тестового задания. Источники по условию: CRM, телефония, платформа курса. Оценочные значения помечены знаком «≈».</footer>
+
+  <dialog id="recDialog" aria-labelledby="recTitle">
+    <div class="dialog-head">
+      <span class="pill pill-own">Рекомендация</span>
+      <button type="button" class="btn step" data-close aria-label="Закрыть">×</button>
+    </div>
+    <h2 id="recTitle">Строить свой отдел, начиная с вечерних горячих заявок</h2>
+    <p><b>Почему:</b></p>
+    <ul class="checks">
+      <li>Медиана первого касания — 8 ч 40 мин, за 15 минут отвечают лишь 6 %.</li>
+      <li>64 % контактов приходят с 18:30 до 22:30.</li>
+      <li>Горячие заявки полностью оплачивают 43 из 100 против 7 из 100 тёплых контактов.</li>
+    </ul>
+    <p><b>Как:</b> пилот 4 недели → 10 человек на 5/2 → 12 с резервом. Подрядчика сохранить на дни запусков.</p>
+    <p class="insight">Решение о полном переходе — после пилота и сравнения стоимости двух вариантов.</p>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="toPlan">Перейти к плану</button>
+      <button type="button" class="btn" data-close>Закрыть</button>
+    </div>
+  </dialog>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
